@@ -4,7 +4,7 @@ import ShowRandomNumber from "./components/Random_numbers"
 export default function App(){
   return(
     <>
-      <h1 style={{ textAlign: "center" }}>Counter APP</h1>
+      <h1 style={{ textAlign: "center" }}>Random Numbers</h1>
 
       <ShowRandomNumber arr={[1,3,6]}/>
 {/* 
